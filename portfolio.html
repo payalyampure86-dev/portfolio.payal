@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payal Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8fafc;
+}
+
+/* Navbar */
+nav{
+    background:#4f46e5;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+/* Sections */
+section{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+}
+
+/* Home */
+#home{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    color:white;
+}
+
+#home h1{
+    font-size:50px;
+}
+
+.profile-img{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    margin-top:20px;
+    object-fit:cover;
+    border:5px solid white;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* About */
+#about{
+    background:#f8fafc;
+}
+
+#about p{
+    max-width:700px;
+    margin-top:15px;
+    line-height:1.8;
+}
+
+/* Education */
+#education{
+    background:#eef2ff;
+}
+
+.edu-box{
+    background:white;
+    padding:20px;
+    margin:10px;
+    width:300px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.edu-box:hover{
+    transform:translateY(-5px);
+}
+
+/* Skills */
+#skills{
+    background:#f1f5f9;
+}
+
+.skills{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.skill-card{
+    background:white;
+    padding:20px;
+    width:200px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.skill-card:hover{
+    transform:translateY(-5px);
+}
+
+/* Contact */
+#contact{
+    background:linear-gradient(135deg,#4f46e5,#7c3aed);
+    color:white;
+}
+
+form{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    width:350px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+input,
+textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+textarea{
+    resize:none;
+    height:100px;
+}
+
+/* Responsive Button */
+button{
+    width:100%;
+    max-width:300px;
+    padding:12px;
+    border:none;
+    background:#4f46e5;
+    color:white;
+    border-radius:25px;
+    cursor:pointer;
+    font-size:16px;
+    display:block;
+    margin:15px auto 0;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#3730a3;
+    transform:scale(1.05);
+}
+
+/* Footer */
+footer{
+    background:#1e1b4b;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+/* Mobile Responsive */
+@media screen and (max-width:768px){
+
+    nav{
+        flex-direction:column;
+        padding:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        margin-top:10px;
+    }
+
+    #home h1{
+        font-size:35px;
+    }
+
+    .profile-img{
+        width:180px;
+        height:180px;
+    }
+
+    form{
+        width:90%;
+    }
+
+    button{
+        width:100%;
+        max-width:none;
+        font-size:14px;
+    }
+
+    .edu-box,
+    .skill-card{
+        width:90%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Payal</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="home">
+    <h1>Payal Yampure</h1>
+    <h3>Web Developer</h3>
+
+    <img src="WhatsApp Image 2026-06-10 at 8.39.55 PM.jpeg"
+         alt="Profile"
+         class="profile-img">
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate IT student currently in my third year.
+        I enjoy web development and learning new technologies.
+    </p>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+
+    <div class="edu-box">
+        <h3>Bachelor of IT</h3>
+        <p>Third Year Student</p>
+    </div>
+
+    <div class="edu-box">
+        <h3>Certifications</h3>
+        <p>AI, C, C++, Infosys</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skills">
+        <div class="skill-card">HTML & CSS</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">Python</div>
+        <div class="skill-card">C & C++</div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+         <input type="message"placeholder="your message">
+        <textarea placeholder="Your Message"></textarea>
+
+        <button type="submit">
+            Send Message
+        </button>
+    </form>
+</section>
+
+
+<footer>
+    <p>© 2026 Payal Portfolio </p>
+</footer>
+
+</body>
+</html>
+```
